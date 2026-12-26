@@ -141,8 +141,8 @@ def render_plotly_histogram(result):
         go.Histogram(
             x=shown,
             nbinsx=50,
-            marker_color="#38bdf8",
-            marker_line_color="#0f172a",
+            marker_color="#f59e0b",
+            marker_line_color="#92400e",
             marker_line_width=1,
             opacity=0.82,
             hovertemplate=f"Intrinsic Value: {sym}%{{x:,.2f}}<br>Simulations: %{{y}}<extra></extra>",
@@ -174,15 +174,15 @@ def render_plotly_histogram(result):
         line_width=0,
         annotation_text=f"{conf:.0%} CI ({sym}{lo:,.0f} - {sym}{hi:,.0f})",
         annotation_position="bottom right",
-        annotation_font_color="#cbd5e1",
+        annotation_font_color="#334155",
     )
     fig.update_layout(
         title=f"Monte Carlo Valuation for {result['ticker']} ({len(prices):,} simulations)",
         xaxis_title=f"Intrinsic Value per Share ({sym})",
         yaxis_title="Frequency",
-        template="plotly_dark",
-        paper_bgcolor="rgba(0,0,0,0)",
-        plot_bgcolor="rgba(15, 23, 42, 0.45)",
+        template="plotly_white",
+        paper_bgcolor="white",
+        plot_bgcolor="white",
         margin=dict(l=20, r=20, t=50, b=40),
         showlegend=False,
     )
